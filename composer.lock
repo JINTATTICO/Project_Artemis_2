@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "66159af64e795010617787f96b90ad3e",
+    "content-hash": "e39a0e73be3075ed0c4de9e7f3a8a343",
     "packages": [
         {
             "name": "jean85/pretty-package-versions",
@@ -226,7 +226,9 @@
     "stability-flags": [],
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
+    "platform": {
+        "ext-mongodb": "*"
+    },
     "platform-dev": [],
     "plugin-api-version": "2.2.0"
 }

@@ -9,6 +9,13 @@ use MongoDB\Driver\Exception\InvalidArgumentException;
 
 header('Content-Type: application/json; charset=utf-8');
 
+if (!extension_loaded('mongodb')) {
+    sendJson([
+        'error' => 'Estensione PHP MongoDB non abilitata.',
+        'details' => 'Installa e abilita ext-mongodb nel php.ini, poi riavvia il server PHP.',
+    ], 500);
+}
+
 $client = new MongoDB\Client(getenv('MONGODB_URI') ?: 'mongodb://localhost:27017');
 $collection = $client->artemis->artemis_crew;
 

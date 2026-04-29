@@ -1,6 +1,7 @@
 {
     "require": {
-        "mongodb/mongodb": "^1.11"
+        "mongodb/mongodb": "^1.11",
+        "ext-mongodb": "*"
     },
     "config": {
         "disable-tls": true

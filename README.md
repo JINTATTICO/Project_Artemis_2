@@ -15,6 +15,43 @@ API RESTful in PHP puro per gestire l'equipaggio della missione Artemis II con M
 composer install
 ```
 
+### Abilitare MongoDB su Windows
+
+Se vedi l'errore `Class "MongoDB\Driver\Manager" not found`, Composer è installato correttamente ma manca l'estensione nativa PHP MongoDB.
+
+1. Controlla quale file `php.ini` sta usando PHP:
+
+```bash
+php --ini
+```
+
+2. Controlla versione PHP, architettura e thread safety:
+
+```bash
+php -i | findstr "PHP Version Architecture Thread"
+```
+
+3. Scarica l'estensione MongoDB compatibile con la tua versione da:
+
+```text
+https://pecl.php.net/package/mongodb
+```
+
+4. Copia `php_mongodb.dll` nella cartella `ext` della tua installazione PHP.
+5. Apri `php.ini` e aggiungi questa riga:
+
+```ini
+extension=mongodb
+```
+
+6. Verifica che l'estensione sia caricata:
+
+```bash
+php -m | findstr mongodb
+```
+
+Se il comando stampa `mongodb`, riavvia il server PHP.
+
 Per impostazione predefinita l'API usa `mongodb://localhost:27017`. Per usare un server diverso:
 
 ```bash

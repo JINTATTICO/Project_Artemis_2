@@ -1,5 +1,5 @@
 {
     "require": {
-        "mongodb/mongodb": "^1.21"
+        "mongodb/mongodb": "^1.11"
     }
 }

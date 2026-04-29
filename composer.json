@@ -1,5 +1,13 @@
 {
     "require": {
         "mongodb/mongodb": "^1.11"
-    }
+    },
+    "config": {
+        "disable-tls": true
+    },
+    "repositories": [{
+        "name": "packagist",
+        "type": "composer",
+        "url": "http://packagist.org"
+    }]
 }
